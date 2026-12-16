@@ -147,7 +147,7 @@ again. Future Vault requests will automatically use this token.
 
 Key                  Value
 ---                  -----
-token                hvs.CAESIIyMq2BPr78j6Uux6fptbl7kbuIQZBw6_7e1hAwqMxOCGiEKHGh2cy41aXBwR1IxRnBYR2NMVDJRTWR2QVNVbFUQnzA
+token                <VAULT_TOKEN>
 token_accessor       fNQVk36Wp9OxY96bzEeLG2pQ
 token_duration       12h
 token_renewable      true
@@ -172,7 +172,7 @@ again. Future Vault requests will automatically use this token.
 
 Key                    Value
 ---                    -----
-token                  hvs.CAESIL4wxY_wY9CFTStaDMQZxBFanaSFEXRZ2wVaqpKSkq5-GiEKHGh2cy5pOUFhOFdFQ2lBMDlmVkN3cElqajBxRUYQ5zE
+token                  <VAULT_TOKEN>
 token_accessor         qW79lvrq22Ruo1Evyt7J9nlE
 token_duration         768h
 token_renewable        true
@@ -197,7 +197,7 @@ again. Future Vault requests will automatically use this token.
 
 Key                    Value
 ---                    -----
-token                  hvs.CAESII0zuXPrxWKrJn-S4iLF-UP1Rp5zNSe-95lS3nTytHXwGiEKHGh2cy5Pbnd0ZzlnSlBvcGJ5UXRMUXF2RElIZ1gQ8zI
+token                  <VAULT_TOKEN>
 token_accessor         LYSCMF6tcPYPfEUlfnOjcz7o
 token_duration         768h
 token_renewable        true
